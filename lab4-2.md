@@ -15,4 +15,4 @@ int main(int argc, char *argv[]){
 }
 ```
 
-![Google](https://jsdelivr.net)
+![Google](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Google_2026_logo.svg/500px-Google_2026_logo.svg.png?utm_source=ru.wikipedia.org&utm_campaign=parser&utm_content=thumbnail)
