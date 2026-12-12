@@ -7,12 +7,12 @@
 | Данилов Айсен Васильевич | ИВТ-26-1 | 432 |
 | Иванов Иван Иванович | **отчислен из-за пропусков** | 430 |
 
-'''cpp
+```cpp
 #include<iostream>
 int main(int argc, char *argv[]){
     std::cout << "Hello, Danilov Aisen Vasilyevich!" << std::endl;
     return 0;
 }
-'''
+```
 
 ![Google](https://google.com)
