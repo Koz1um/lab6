@@ -15,4 +15,4 @@ int main(int argc, char *argv[]){
 }
 ```
 
-![Google]([https://google.com](https://it-tehnik.ru/layfhaki/25-google-tips.html))
+![Google]([[https://google.com](https://it-tehnik.ru/layfhaki/25-google-tips.html)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7iq1rjeI1_G4jRG6O_uENX1rCbgsQeCAMw5ySJBerjQ&s=10))
